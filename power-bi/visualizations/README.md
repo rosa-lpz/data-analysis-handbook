@@ -2,12 +2,12 @@
 
 
 
-## Cards, KPIs and gauges
+## [Cards, KPIs and gauges](cards-kpis-gauges/)
 
 * [Card visuals](cards-kpis-gauges/cards.md)
 * [KPIs](cards-kpis-gauges/kpis.md)
 
-
+## [Bookmarks](bookmarks.md)
 
 
 
