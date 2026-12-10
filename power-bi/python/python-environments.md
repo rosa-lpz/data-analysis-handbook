@@ -50,8 +50,6 @@ python3 -m ensurepip --default-pip
 
 
 
-## 
-
 ### Windows
 
 ```cmd
@@ -83,7 +81,7 @@ conda create --name <env-name>
 
 To add packages while creating an environment, specify them after the environment name:
 
-```
+```bash
 conda create --name myenvironment python numpy pandas
 conda create --name myenvironment python==3.11 pandas==2.2.2 seaborn==0.13.2 matplotlib==3.8.4
 
@@ -97,11 +95,11 @@ For more information on working with environments, see [Managing environments](h
 
 ### List of conda environments
 
-```
+```bash
 conda info --envs
 ```
 
-output
+**Output**
 
 ````bash
 conda environments:
