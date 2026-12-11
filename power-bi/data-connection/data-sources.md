@@ -1,6 +1,6 @@
 # Data sources
 
-## Sharepoint
+## Sharepoint - Excel file
 
 ### Power Query
 
@@ -17,6 +17,19 @@
 ´´´bash
 
 =Tab.SelectRows(Source, each Text.Contains([Folder Path], "folder-name "))
+
+´´´
+
+#### Navigation steps
+
+* Select file
+* Select sheet 
+
+#### Promote headers
+
+´´´bash
+
+=Tab.PromoteHeaders(Sheet1_Sheet,[PromoteAllScalars=true])
 
 ´´´
 
