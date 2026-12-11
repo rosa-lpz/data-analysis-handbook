@@ -2,7 +2,23 @@
 
 ## Sharepoint
 
+### Power Query
 
+#### Source
+
+´´´bash
+
+=SharePoint Files("http://company-name.sharepoint.com/sites/folder-name", [ApiVersion=15])
+
+´´´
+
+#### Filter
+
+´´´bash
+
+=Tab.SelectRows(Source, each Text.Contains([Folder Path], "folder-name "))
+
+´´´
 
 **References**
 
